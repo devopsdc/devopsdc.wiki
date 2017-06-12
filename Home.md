@@ -12,3 +12,7 @@ You're free to post to the mailing list, https://www.meetup.com/DevOpsDC/message
 Make a pull request against: https://github.com/devopsdc/devopsdc/blob/master/speakers.md
 
 If we leave it languishing, nudge us on Twitter: @devopsdc
+
+## How do I advertise for my DevOps related event?
+
+You may do a pull request <link to be updated later> to submit your event information. Events relevant to the interests of our group are advertised on a introductory slides of the meetup.
